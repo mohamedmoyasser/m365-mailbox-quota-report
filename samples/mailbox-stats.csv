@@ -1,0 +1,9 @@
+DisplayName,PrimarySmtpAddress,TotalItemSizeBytes,ProhibitSendQuotaBytes,LastLogonTime
+Ahmed Smith,a.smith@contoso.com,49.1 GB,50 GB,2026-12-17 09:12
+Mona Hassan,m.hassan@contoso.com,38.4 GB,50 GB,2026-06-01 08:40
+Sara Adel,s.adel@contoso.com,12.0 GB,50 GB,2026-12-18 07:55
+Operations Room,ops-room@contoso.com,44.9 GB,50 GB,
+Finance Archive,finance-archive@contoso.com,50.2 GB,50 GB,2026-11-30 16:02
+Karim Nabil,k.nabil@contoso.com,7.5 GB,50 GB,2026-03-14 11:20
+IT Support,it-support@contoso.com,21.3 GB,50 GB,2026-12-18 08:01
+Nour Adel,n.adel@contoso.com,48.7 GB,50 GB,2026-12-16 18:44
